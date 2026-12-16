@@ -1,10 +1,10 @@
 {
   "packageName": "com.harshjain883.riogram",
-  "versionCode": 7374,
-  "versionName": "13.4.3",
+  "versionCode": 7375,
+  "versionName": "13.4.4",
   "minSdk": 23,
-  "releaseUrl": "https://github.com/harshjain883/Rioki/releases/tag/v13.4.3",
-  "apkUrl": "https://github.com/harshjain883/Rioki/releases/download/v13.4.3/Riogram-v13.4.3.apk",
-  "sha256": "36841e7a8a4dce0b7fead299c6d0e6f6013eec1977152def9c88010a7d23ee1a",
-  "changelog": "• Blocked TL_speakingInGroupCallAction & RTP voice activity when No Mic Blink is ON\n• Instant 30s auto-update check on app open & resume\n• Added manual Check for Updates button in Riogram Features"
+  "releaseUrl": "https://github.com/harshjain883/Rioki/releases/tag/v13.4.4",
+  "apkUrl": "https://github.com/harshjain883/Rioki/releases/download/v13.4.4/Riogram-v13.4.4.apk",
+  "sha256": "5500fe37394e66aa069e0af03738093292cbdf0d7f441f701f8907a08fe4affe",
+  "changelog": "• Permanent No Mic Blink (blocked speaking indicator packets & RTP voice activity)\n• Instant 30s auto-update check on open & resume\n• Added manual Check for Updates button in Riogram Features"
 }
