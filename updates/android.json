@@ -5,6 +5,6 @@
   "minSdk": 23,
   "releaseUrl": "https://github.com/harshjain883/Rioki/releases/tag/v13.4.3",
   "apkUrl": "https://github.com/harshjain883/Rioki/releases/download/v13.4.3/Riogram-v13.4.3.apk",
-  "sha256": "14ba0eabae5aa53141e5962bb058b355c7a2452338f45b4bcfdf97eff5a1b913",
-  "changelog": "• Instant 30s auto-update check on app open & resume\n• Added manual Check for Updates button in Riogram Features\n• Permanent stealth mic in Voice Chats (stripped RTP voice activity)"
+  "sha256": "36841e7a8a4dce0b7fead299c6d0e6f6013eec1977152def9c88010a7d23ee1a",
+  "changelog": "• Blocked TL_speakingInGroupCallAction & RTP voice activity when No Mic Blink is ON\n• Instant 30s auto-update check on app open & resume\n• Added manual Check for Updates button in Riogram Features"
 }
