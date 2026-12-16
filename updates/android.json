@@ -1,10 +1,10 @@
 {
   "packageName": "com.harshjain883.riogram",
-  "versionCode": 7372,
-  "versionName": "13.4.1",
+  "versionCode": 7373,
+  "versionName": "13.4.2",
   "minSdk": 23,
-  "releaseUrl": "https://github.com/harshjain883/Rioki/releases/tag/v13.4.1",
-  "apkUrl": "https://github.com/harshjain883/Rioki/releases/download/v13.4.1/Riogram-v13.4.1.apk",
-  "sha256": "cb94cb92b8327239ee3d572a52e6ab9955073d4e1b8f141fecd0383a1f3aced4",
-  "changelog": "• Fixed No Mic Blink speaking glow in Voice Chats\n• Updated creator profile to 𝁘 ᰻⃪᱂ σ в в ι η 🫀 ྊ྄𓂃 (@II_ROBBIN_ll)"
+  "releaseUrl": "https://github.com/harshjain883/Rioki/releases/tag/v13.4.2",
+  "apkUrl": "https://github.com/harshjain883/Rioki/releases/download/v13.4.2/Riogram-v13.4.2.apk",
+  "sha256": "dffb6ea780bdd9065274846ee31631a46ce4d190f472532504a8b3156c776351",
+  "changelog": "• Permanent stealth mic in Voice Chats (stripped RTP voice activity & audio-level headers when No Mic Blink is ON)"
 }
