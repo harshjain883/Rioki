@@ -1,10 +1,10 @@
 {
   "packageName": "com.harshjain883.riogram",
-  "versionCode": 7373,
-  "versionName": "13.4.2",
+  "versionCode": 7374,
+  "versionName": "13.4.3",
   "minSdk": 23,
-  "releaseUrl": "https://github.com/harshjain883/Rioki/releases/tag/v13.4.2",
-  "apkUrl": "https://github.com/harshjain883/Rioki/releases/download/v13.4.2/Riogram-v13.4.2.apk",
-  "sha256": "dffb6ea780bdd9065274846ee31631a46ce4d190f472532504a8b3156c776351",
-  "changelog": "• Permanent stealth mic in Voice Chats (stripped RTP voice activity & audio-level headers when No Mic Blink is ON)"
+  "releaseUrl": "https://github.com/harshjain883/Rioki/releases/tag/v13.4.3",
+  "apkUrl": "https://github.com/harshjain883/Rioki/releases/download/v13.4.3/Riogram-v13.4.3.apk",
+  "sha256": "14ba0eabae5aa53141e5962bb058b355c7a2452338f45b4bcfdf97eff5a1b913",
+  "changelog": "• Instant 30s auto-update check on app open & resume\n• Added manual Check for Updates button in Riogram Features\n• Permanent stealth mic in Voice Chats (stripped RTP voice activity)"
 }
